@@ -1,0 +1,61 @@
+Instructions: Copy the dataset below into a file named products.js. Solve every question in a separate function or clearly commented block in solutions.js. Use modern ES6+ syntax only. Do not use for loops where an array method is more suitable, and do not mutate the original array unless the question says so. Print the output using console.log or console.table.
+
+Dataset
+const products = [
+{ id: 1, name: "Wireless Mouse", category: "Electronics", price: 799,
+stock: 25, rating: 4.3, isActive: true, tags: ["wireless", "office"],
+seller: { name: "TechHub", city: "Kolkata" } },
+{ id: 2, name: "Mechanical Keyboard", category: "Electronics", price: 3499,
+stock: 8, rating: 4.7, isActive: true, tags: ["gaming", "rgb"],
+seller: { name: "KeyWorld", city: "Mumbai" } },
+{ id: 3, name: "Running Shoes", category: "Fashion", price: 2599,
+stock: 40, rating: 4.1, isActive: true, tags: ["sports", "shoes"],
+seller: { name: "FitStep", city: "Delhi" } },
+{ id: 4, name: "Cotton T-Shirt", category: "Fashion", price: 499,
+stock: 120, rating: 3.9, isActive: true, tags: ["casual", "cotton"],
+seller: { name: "UrbanWear", city: "Kolkata" } },
+{ id: 5, name: "Steel Water Bottle", category: "Home", price: 649,
+stock: 0, rating: 4.5, isActive: false, tags: ["fitness", "steel"],
+seller: { name: "HomeNest", city: "Pune" } },
+{ id: 6, name: "Desk Lamp", category: "Home", price: 1199,
+stock: 15, rating: 4.0, isActive: true, tags: ["office", "light"],
+seller: { name: "HomeNest", city: "Pune" } },
+{ id: 7, name: "Bluetooth Speaker", category: "Electronics", price: 1999,
+stock: 5, rating: 4.6, isActive: true, tags: ["wireless", "music"],
+seller: { name: "TechHub", city: "Kolkata" } },
+{ id: 8, name: "Yoga Mat", category: "Sports", price: 899,
+stock: 32, rating: 4.2, isActive: true, tags: ["fitness", "yoga"],
+seller: { name: "FitStep", city: "Delhi" } },
+{ id: 9, name: "Backpack", category: "Fashion", price: 1499,
+stock: 18, rating: 4.4, isActive: true, tags: ["travel", "casual"],
+seller: { name: "UrbanWear", city: "Kolkata" } },
+{ id: 10, name: "Notebook Pack", category: "Stationery", price: 249,
+stock: 200, rating: 3.8, isActive: true, tags: ["office", "paper"],
+seller: { name: "PaperPlus", city: "Chennai" } },
+{ id: 11, name: "Gaming Headset", category: "Electronics", price: 2999,
+stock: 3, rating: 4.8, isActive: false, tags: ["gaming", "wireless"],
+seller: { name: "KeyWorld", city: "Mumbai" } },
+{ id: 12, name: "Dumbbell Set", category: "Sports", price: 3999,
+stock: 10, rating: 4.5, isActive: true, tags: ["fitness", "strength"],
+seller: { name: "FitStep", city: "Delhi" } },
+];
+
+Questions
+Q1. Return an array containing only the names of all active products (isActive: true).
+Q2. Calculate the total inventory value of the store (sum of price × stock) using reduce.
+Q3. Find the product with the highest rating. Print its name and rating.
+Q4. Create a new array sorted by price in descending order. Prove the original products array is unchanged.
+Q5. Group the products by category and return an object such as { Electronics: [...], Fashion: [...]
+} using reduce.
+Q6. Calculate the average price per category and print the result using console.table.
+Q7. Using object destructuring (including nested destructuring), print every product as Name – SellerCity (example:
+Wireless Mouse – Kolkata).
+Q8. Using every and some: (a) check if every product has price > 0, (b) check if at least one product is out of stock.
+Q9. Return a list of unique tags across all products using flatMap and Set.
+Q10. Create a new array where each product has an additional property discountedPrice (10% off, rounded) using the spread operator. The original array must not change.
+Q11. Immutably update the stock of the product with id = 7 by reducing it by 1. Return a new array (do not use push/assignment on the original).
+Q12. Write a function paginate(array, page, pageSize) that returns the correct slice and metadata {data, currentPage, totalPages, totalItems }. Test with pageSize = 5.
+Q13. Return the names of the top 3 highest rated active products, in descending order of rating.
+Q14. Write a function removeById(array, id) that returns a new array without the matching product. Handle the case where the id does not exist by throwing an error with a meaningful message.
+Q15. Write an async function fetchProducts() that returns the products after 500 ms using a Promise and setTimeout. Then, using async/await with try...catch, fetch the data and print all products with stock less than 10. Also simulate a failure (reject) and show how the error is handled.
+	
